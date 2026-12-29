@@ -1,4 +1,4 @@
-# PDAL Cookbook — point-cloud inspection and pipeline patterns
+# PDAL Cookbook — inspect and transform geospatial point clouds
 
 <!-- ZQM-START -->
 <!-- markdownlint-disable MD033 -->
@@ -11,9 +11,11 @@
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
+## Purpose and scope
+
 A **PDAL cookbook** for point-cloud pipelines, translation, and pgPointCloud ingest. Patterns are drawn from the ZQM fleet's PDAL 2.10.0 installs (bundled with the QGIS stack) and its sample-LAS validation work. It is intended for Geospatial engineers and LiDAR practitioners who move point clouds between files and databases. Validate each pattern against your own data, software versions, and operating environment before adopting it.
 
-## Repository role and status
+## Status
 
 **Status:** Active, public — five design-stage patterns. CI validates Python/shell syntax, inventory, and static output contracts; PDAL 2.10.0 runtime behavior and pgPointCloud connectivity remain unverified.
 
