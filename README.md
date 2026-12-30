@@ -34,15 +34,16 @@ See [docs/installation.md](docs/installation.md) for software setup, platform pr
 
 ## Prerequisites
 
-- PDAL 2.10.0
-- A sample LAS/LAZ file, or your own point-cloud data
-- Bash
+- PDAL 2.10.0 is the cookbook's compatibility target; PDAL 2.10.2 is the current upstream release as of 2026-12-29
+- Python 3.11+ (stdlib only for fixture generators)
+- Bash on Linux/macOS/WSL2, or an equivalent shell on Windows
+- Optional `libpdal-pgpointcloud` plugin and a separately provisioned PostgreSQL/pgPointCloud server only for pattern 04
 
 ## Quickstart
 
 <badge color="warning">No runtime-validated quickstart</badge>
 
-The five patterns are design-stage examples. Some include asserted fixture expectations, but the README explicitly states that PDAL 2.10.0 runtime behavior and pgPointCloud connectivity remain unverified. The current workflow checks Python compilation, example inventory/contracts, and shell syntax; it does not execute PDAL against LAS/LAZ data or a database. Start with [pattern 01](examples/01-info/README.md) to review its inputs and expected output, then validate the exact PDAL build and flags in an isolated workspace before treating the commands as operational. No end-to-end runtime result or cleanup behavior is certified here.
+The five patterns are design-stage examples. Some include asserted fixture expectations, but the README explicitly states that PDAL runtime behavior and pgPointCloud connectivity remain unverified. The current workflow checks Python compilation, example inventory/contracts, and shell syntax; it does not execute PDAL against LAS/LAZ data or a database. Start with [pattern 01](examples/01-info/README.md) to review its inputs and expected output, then validate the exact PDAL build and flags in an isolated workspace before treating the commands as operational. No end-to-end runtime result or cleanup behavior is certified here.
 
 ## Examples / Patterns
 
