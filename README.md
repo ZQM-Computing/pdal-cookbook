@@ -28,6 +28,10 @@ Geospatial engineers and LiDAR practitioners who move point clouds between files
 
 **Standing:** This repository is maintained independently. Automated checks cover only the paths and environments configured in its workflows; they do not establish production readiness or operational certification.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 - PDAL 2.10.0
